@@ -1,20 +1,15 @@
-# Hej, I'm Anders.
+<a href="https://ander507.dev"><img src="profile/header.webp" width="100%" alt="Hej, I'm Anders. Software developer based in Denmark."></a>
 
-I'm a developer from Denmark. I build Windows utilities, experiment with desktop interfaces in the browser, and spend a little too much time on Minecraft redstone.
+I build Windows utilities, experiment with desktop interfaces in the browser, and spend a little too much time on Minecraft redstone.
 
-### What I've built
+### Selected projects
 
-**[Chalkline](https://github.com/Ander507/Chalkline)** · Minecraft  
-I made this mod to plan traps. You can mark blocks, number each step, and draw a route through the build. [See a marked-up trap](https://github.com/Ander507/Chalkline/blob/main/docs/images/trap.webp).
-
-**[SnipClip](https://github.com/Ander507/SnipClip)** · Windows  
-A searchable clipboard history that lives in the system tray. Grab text from a screenshot or trim a screen recording without leaving the app.
-
-**[PortSentinel](https://github.com/Ander507/PortSentinel)** · Windows  
-Save a snapshot of your listening TCP ports and devices on your local network. PortSentinel lets you know when something new shows up.
-
-**[ZtionixOS](https://github.com/Ander507/ZtionixOS)** · Web  
-A desktop inside a browser tab, complete with movable windows, a dock, apps, and a virtual file system.
+<p align="center">
+  <a href="https://github.com/Ander507/Chalkline"><img src="profile/Chalkline.webp" width="408" alt="Chalkline — Plan Minecraft traps with marked blocks and routes"></a>
+  <a href="https://github.com/Ander507/SnipClip"><img src="profile/SnipClip.webp" width="408" alt="SnipClip — Search clipboard history and copy text from screenshots"></a>
+  <a href="https://github.com/Ander507/PortSentinel"><img src="profile/PortSentinel.webp" width="408" alt="PortSentinel — Monitor changes to listening ports and network devices on Windows"></a>
+  <a href="https://github.com/Ander507/ZtionixOS"><img src="profile/ZtionixOS.webp" width="408" alt="ZtionixOS — Run a desktop inside a browser tab"></a>
+</p>
 
 ---
 
