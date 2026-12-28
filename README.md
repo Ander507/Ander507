@@ -1,74 +1,21 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1E3A5F,100:3B82F6&height=120&section=header" alt="" />
-</div>
+# Hej, I'm Anders.
 
-# Hi, I'm Anders
+I'm a developer from Denmark. I build Windows utilities, experiment with desktop interfaces in the browser, and spend a little too much time on Minecraft redstone.
 
-I build web apps, desktop tools, and OS shells — from a fake desktop in the browser to Windows tray utilities that watch your ports.
+### What I've built
 
-- 🛠️ **Tech stack:** TypeScript, React / Next.js, SvelteKit, Rust, Go, C#
-- 🔭 **Current focus:** Web ecosystem projects, system utilities, and UI design
+**[Chalkline](https://github.com/Ander507/Chalkline)** · Minecraft  
+I made this mod to plan traps. You can mark blocks, number each step, and draw a route through the build. [See a marked-up trap](https://github.com/Ander507/Chalkline/blob/main/docs/images/trap.webp).
 
-<p align="center">
-  <a href="https://ander507.dev"><img src="https://img.shields.io/badge/Portfolio-ander507.dev-0B1220?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://ko-fi.com/ander507"><img src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
-  <a href="https://www.instagram.com/ander507_/"><img src="https://img.shields.io/badge/Instagram-ander507__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://discord.gg/cY6Xfc6csX"><img src="https://img.shields.io/badge/Discord-Ander507-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-</p>
+**[SnipClip](https://github.com/Ander507/SnipClip)** · Windows  
+A searchable clipboard history that lives in the system tray. Grab text from a screenshot or trim a screen recording without leaving the app.
 
----
+**[PortSentinel](https://github.com/Ander507/PortSentinel)** · Windows  
+Save a snapshot of your listening TCP ports and devices on your local network. PortSentinel lets you know when something new shows up.
 
-### Featured work
-
-<p align="center">
-  <a href="https://github.com/Ander507/ZtionixOS">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=Ander507&repo=ZtionixOS&theme=tokyonight&hide_border=true" alt="ZtionixOS" />
-  </a>
-  <a href="https://github.com/Ander507/PortSentinel">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=Ander507&repo=PortSentinel&theme=tokyonight&hide_border=true" alt="PortSentinel" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Ander507/AuraWatch">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=Ander507&repo=AuraWatch&theme=tokyonight&hide_border=true" alt="AuraWatch" />
-  </a>
-  <a href="https://github.com/Ander507/OmniTab">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=Ander507&repo=OmniTab&theme=tokyonight&hide_border=true" alt="OmniTab" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Ander507/SnipClip">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=Ander507&repo=SnipClip&theme=tokyonight&hide_border=true" alt="SnipClip" />
-  </a>
-  <a href="https://ander507.dev">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=Ander507&repo=ander507-studio&theme=tokyonight&hide_border=true" alt="ander507.dev" />
-  </a>
-</p>
+**[ZtionixOS](https://github.com/Ander507/ZtionixOS)** · Web  
+A desktop inside a browser tab, complete with movable windows, a dock, apps, and a virtual file system.
 
 ---
 
-### Tech stack & tools
-
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
----
-
-### GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Ander507&show_icons=true&theme=tokyonight&hide_border=true" alt="Anders' GitHub stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Ander507&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1E3A5F,100:3B82F6&height=120&section=footer" alt="" />
-</div>
+**[ander507.dev](https://ander507.dev)** &nbsp; · &nbsp; [Discord](https://discord.gg/cY6Xfc6csX) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/ander507_/) &nbsp; · &nbsp; [Ko-fi](https://ko-fi.com/ander507)
